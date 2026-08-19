@@ -6,23 +6,23 @@ const TESTIMONIALS = [
   {
     quote:
       "Vericotte transformed our tax approach completely. Their proactive counsel saved us millions and gave us a strategic edge.",
-    name: "Adaeze Nwosu",
-    role: "CFO, Zenith Manufacturing",
-    initials: "AN",
+    name: "Atinuke Adedayo",
+    role: "CEO, Laveda",
+    initials: "AA",
   },
   {
     quote:
       "The rigour and professionalism of their audit team is unmatched. They delivered on time, every time — with insight that went far beyond compliance.",
-    name: "Olumide Adeyemi",
-    role: "Managing Director, Lighthouse Group",
-    initials: "OA",
+    name: "Adeyemi Sulayman",
+    role: "Executive Director, All Spice",
+    initials: "AS",
   },
   {
     quote:
       "From our first meeting, it was clear Vericotte operates at a different level. Transparent, responsive, and genuinely invested in our success.",
-    name: "Fatima Bello",
-    role: "Founder & CEO, Harmattan Fintech",
-    initials: "FB",
+    name: "Nelson Ogbe",
+    role: "CEO, 24 Energy and Services",
+    initials: "NO",
   },
 ];
 

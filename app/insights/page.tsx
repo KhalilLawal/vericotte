@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
+import SubscribeForm from "@/app/components/SubscribeForm";
 import {
   ARTICLES,
   CATEGORIES,
@@ -234,23 +235,12 @@ export default function InsightsPage() {
             of tax, regulatory, and business intelligence for Nigerian
             executives.
           </p>
-          <form
-            onSubmit={(e) => e.preventDefault()}
-            className="mt-10 flex flex-col gap-3 sm:flex-row sm:justify-center"
-          >
-            <input
-              type="email"
-              placeholder="your@email.com"
-              required
-              className="w-full rounded-lg border border-white/15 bg-white/10 px-5 py-3.5 text-sm text-white placeholder-white/30 outline-none focus:border-orange focus:bg-white/15 transition-all duration-200 sm:w-72"
-            />
-            <button
-              type="submit"
-              className="rounded-lg bg-orange px-8 py-3.5 text-sm font-bold text-white transition-all duration-200 hover:bg-warm-orange hover:scale-105"
-            >
-              Subscribe
-            </button>
-          </form>
+          <SubscribeForm
+            formClassName="mt-10 flex flex-col gap-3 sm:flex-row sm:justify-center"
+            inputClassName="w-full rounded-lg border border-white/15 bg-white/10 px-5 py-3.5 text-sm text-white placeholder-white/30 outline-none focus:border-orange focus:bg-white/15 transition-all duration-200 sm:w-72"
+            buttonClassName="rounded-lg bg-orange px-8 py-3.5 text-sm font-bold text-white transition-all duration-200 hover:bg-warm-orange hover:scale-105 disabled:opacity-60 disabled:hover:scale-100"
+            placeholder="your@email.com"
+          />
           <p className="mt-4 text-[11px] text-white/25">
             No spam. Unsubscribe at any time.
           </p>

@@ -6,32 +6,31 @@ const FEATURES = [
   {
     title: "Certified Professionals",
     description:
-      "ICAN-licensed, FIRS-compliant experts delivering audit, tax, and advisory services to the highest professional standards.",
+      "Experienced chartered accountants and professionals delivering audit, tax, and advisory services grounded in professional standards, technical rigour, and practical business understanding.",
   },
   {
-    title: "Technology-Driven",
+    title: "Smarter and Faster Ways of Working",
     description:
-      "Modern reporting tools and real-time visibility — we leverage technology to deliver faster, smarter results.",
+      "We use technology and modern tools where they create genuine value — improving efficiency, visibility, communication, and the quality of our work.",
   },
   {
-    title: "Sector Specialists",
+    title: "Industry Insight",
     description:
-      "Deep expertise across fintech, real estate, manufacturing, NGOs, and more — tailored insight for your industry.",
+      "Experience across financial services, fintech, oil & gas, consumer goods, education, NGOs, and other sectors — enabling solutions shaped around the realities of each business.",
   },
   {
     title: "Proactive Counsel",
     description:
-      "We identify risks before they surface and opportunities before they pass, keeping you ahead at every turn.",
+      "We look beyond today's numbers to identify emerging risks, uncover opportunities, and help our clients make better decisions before problems become costly.",
   },
   {
     title: "Transparent Pricing",
-    description:
-      "Clear deliverables, honest fees, no hidden charges. Every engagement begins with full transparency.",
+    description: "Clear scope. Clear deliverables. Clear fees.",
   },
   {
-    title: "Youthful Vigour, Proven Expertise",
+    title: "Fresh Thinking. Proven Experience.",
     description:
-      "The hunger to outperform, backed by decades of combined experience across Nigeria's professional landscape.",
+      "We bring fresh perspectives, entrepreneurial energy, and a forward-looking approach together with years of professional experience and international exposure.",
   },
 ];
 
@@ -54,7 +53,7 @@ export default function WhyVericotte() {
             Why Choose Vericotte
           </span>
           <h2 className="mt-2 text-3xl font-extrabold leading-tight text-white lg:text-4xl">
-            Built Different. Built Better.
+            Built Different. Built for What&rsquo;s Next.
           </h2>
         </div>
 

@@ -46,27 +46,6 @@ const PERKS = [
         viewBox="0 0 24 24"
         aria-hidden="true"
       >
-        <circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.5" />
-        <path
-          d="M2 12h4M18 12h4M12 2v4M12 18v4"
-          stroke="currentColor"
-          strokeWidth="1.5"
-          strokeLinecap="round"
-        />
-      </svg>
-    ),
-    title: "Global Network",
-    body: "Join a firm with an alumni network spanning Big-4 and global corporations across four continents — and grow your own network from the start.",
-  },
-  {
-    icon: (
-      <svg
-        width="24"
-        height="24"
-        fill="none"
-        viewBox="0 0 24 24"
-        aria-hidden="true"
-      >
         <path
           d="M9 3H5a2 2 0 00-2 2v4M9 3h6M9 3v18m6-18H19a2 2 0 012 2v4M15 3v18M3 9h18M3 15h18"
           stroke="currentColor"
@@ -168,7 +147,7 @@ export default function CareersPage() {
           </h2>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {PERKS.map((perk) => (
             <div
               key={perk.title}
@@ -197,7 +176,7 @@ export default function CareersPage() {
                 Open Positions
               </p>
               <h2 className="text-3xl font-extrabold tracking-tight text-navy">
-                {ROLES.length} roles available
+                Join the team.
               </h2>
             </div>
             <p className="text-sm text-charcoal/50 sm:text-right">

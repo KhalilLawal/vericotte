@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
@@ -12,18 +11,16 @@ export const metadata: Metadata = {
 
 const TEAM = [
   {
-    name: "Oladimeji Lawal",
-    credentials: "BSc · ACA · CBAP",
+    name: "Dimeji Lawal",
+    credentials: "BSc Finance · ACA",
     title: "Managing Partner",
     department: "Audit & Assurance",
-    image: "https://i.pravatar.cc/400?img=12",
-    color: "from-navy to-teal",
-    bio: "Nearly a decade of expertise spanning audit, technology consulting, and financial modelling. Formerly with PricewaterhouseCoopers, Kreston, and BerryDunn (New York). Serves clients across banking, oil & gas, manufacturing, and not-for-profit sectors.",
+    bio: "Dimeji is a professional services leader with more than a decade of experience spanning audit, advisory, business analysis, and technology-enabled transformation. A former Manager at PricewaterhouseCoopers (PwC) who has worked across banking and financial services, fintech, oil & gas and energy, consumer and retail, manufacturing, education, and not-for-profit organisations in addition to international experience and exposure to US practice environment through BerryDunn in New York. His career also includes extensive experience at Kreston Pedabo and SAPRO, bringing together local and international perspectives to help organisations navigate complexity, strengthen performance, and make better decisions.",
     credentials_detail: [
       "BSc Finance — University of Ilorin",
-      "ACA (ICAN)",
-      "Certified Business Analysis Professional (CBAP)",
-      "Associate, NIM (Chartered)",
+      "ACA — Institute of Chartered Accountants of Nigeria (ICAN)",
+      "Associate — Nigerian Institute of Management (Chartered)",
+      "MBA, Artificial Intelligence — Nexford University (In View)",
     ],
     locations: ["Lagos", "New York"],
   },
@@ -32,8 +29,6 @@ const TEAM = [
     credentials: "BSc · MSc · MBA",
     title: "Partner, Business Advisory",
     department: "Advisory",
-    image: "https://i.pravatar.cc/400?img=15",
-    color: "from-teal to-grad-teal",
     bio: "Strategist and Business Transformation Consultant with a track record across Technology, EPC, Finance, Logistics, and Oil & Gas. Extensive cross-border experience in Nigeria, Kenya, and Brazil.",
     credentials_detail: [
       "BSc Accounting",
@@ -48,8 +43,6 @@ const TEAM = [
     credentials: "BSc · APICS-CSCP · PMP",
     title: "Partner, Technology Consulting",
     department: "Technology",
-    image: "https://i.pravatar.cc/400?img=11",
-    color: "from-navy to-dark-navy",
     bio: "Over two decades of digital transformation and enterprise architecture expertise. Career includes pivotal roles at Thermo Fisher Scientific, Amazon, Maersk, and Adecco Group across Nigeria and the United Kingdom.",
     credentials_detail: [
       "BSc Finance — University of Ilorin",
@@ -62,21 +55,17 @@ const TEAM = [
   {
     name: "Fatimah Lawal",
     credentials: "BSc · ACA",
-    title: "Partner, Corporate Accounting & Advisory",
+    title: "Lead, Corporate Accounting Services",
     department: "Accounting",
-    image: "https://i.pravatar.cc/400?img=49",
-    color: "from-teal to-navy",
-    bio: "Leads the Corporate Accounting and Tax Services unit with relentless commitment to quality. Significant contributions across professional services, entertainment, hospitality, and real estate.",
+    bio: "Leads the Corporate Accounting Services unit with relentless commitment to quality. Significant contributions across professional services, entertainment, hospitality, and real estate.",
     credentials_detail: ["BSc Finance — University of Ilorin", "ACA (ICAN)"],
     locations: ["Lagos"],
   },
   {
     name: "Adeoye Hafeez Abiola",
     credentials: "BSc · ACA · ITS",
-    title: "Partner, Tax Compliance & Advisory",
+    title: "Lead, Tax Compliance & Advisory",
     department: "Tax",
-    image: "https://i.pravatar.cc/400?img=14",
-    color: "from-grad-teal to-teal",
     bio: "Distinguished tax professional covering compliance, transfer pricing, and international taxation. Recognized specialist in multi-jurisdiction tax regimes across Nigeria, Kenya, Ghana, Zambia, and DRC.",
     credentials_detail: [
       "BSc Business Administration",
@@ -121,16 +110,24 @@ export default function TeamPage() {
           </div>
 
           {/* Stats strip */}
-          <div className="mt-14 flex flex-wrap gap-8 border-t border-white/10 pt-10">
+          <div className="mt-14 grid grid-cols-2 gap-3 border-t border-white/10 pt-10 sm:gap-4 lg:grid-cols-4">
             {[
-              { value: "5", label: "Senior Partners" },
-              { value: "20+", label: "Years Combined Experience" },
-              { value: "4", label: "Countries of Practice" },
-              { value: "Big-4", label: "Alumni Network" },
+              { value: "3", label: "Professional Leaders" },
+              { value: "30+", label: "Years of Combined Experience" },
+              {
+                value: "4",
+                label: "Countries of International Experience",
+              },
+              { value: "11", label: "Sectors Served" },
             ].map((s) => (
-              <div key={s.label}>
-                <p className="text-2xl font-extrabold text-orange">{s.value}</p>
-                <p className="mt-0.5 text-xs font-semibold uppercase tracking-wider text-white/40">
+              <div
+                key={s.label}
+                className="rounded-xl border border-white/10 bg-white/5 px-4 py-4 sm:px-5 sm:py-5"
+              >
+                <p className="text-2xl font-extrabold text-orange sm:text-3xl">
+                  {s.value}
+                </p>
+                <p className="mt-1 text-[10px] font-semibold uppercase leading-snug tracking-wider text-white/40 sm:text-xs">
                   {s.label}
                 </p>
               </div>
@@ -142,38 +139,23 @@ export default function TeamPage() {
       {/* ── Team Grid ── */}
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {TEAM.map((member, i) => (
+          {TEAM.map((member) => (
             <div
               key={member.name}
               className="group relative flex flex-col overflow-hidden rounded-2xl bg-white border border-navy/8 shadow-sm shadow-navy/5 hover:shadow-xl hover:shadow-navy/10 transition-all duration-500 hover:-translate-y-1"
             >
-              {/* Photo */}
-              <div className="relative h-64 overflow-hidden">
-                <div
-                  className={`absolute inset-0 bg-linear-to-br ${member.color} opacity-90`}
-                />
-                <Image
-                  src={member.image}
-                  alt={`Portrait of ${member.name}`}
-                  fill
-                  className="object-cover object-top mix-blend-overlay opacity-60"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  priority={i < 3}
-                />
-                {/* Dept badge */}
-                <div className="absolute top-4 left-4">
-                  <span
-                    className={`inline-block rounded-full border px-3 py-1 text-[10px] font-bold uppercase tracking-widest backdrop-blur-sm ${DEPT_COLORS[member.department]}`}
-                  >
-                    {member.department}
-                  </span>
-                </div>
-                {/* Location pills */}
-                <div className="absolute bottom-4 right-4 flex gap-1.5">
+              {/* Header bar — department & locations */}
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-navy/8 bg-off-white px-6 py-4">
+                <span
+                  className={`inline-block rounded-full border px-3 py-1 text-[10px] font-bold uppercase tracking-widest ${DEPT_COLORS[member.department]}`}
+                >
+                  {member.department}
+                </span>
+                <div className="flex flex-wrap gap-1.5">
                   {member.locations.map((loc) => (
                     <span
                       key={loc}
-                      className="rounded-full bg-black/30 px-2.5 py-0.5 text-[10px] font-semibold text-white/80 backdrop-blur-sm"
+                      className="rounded-full bg-navy/5 px-2.5 py-0.5 text-[10px] font-semibold text-navy/60"
                     >
                       {loc}
                     </span>
@@ -227,25 +209,30 @@ export default function TeamPage() {
       {/* ── Values stripe ── */}
       <section className="bg-navy py-20">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid gap-10 md:grid-cols-3 lg:gap-16">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.25em] text-orange mb-3">
-                Our Edge
-              </p>
-              <h2 className="text-3xl font-extrabold tracking-tight text-white">
-                Diverse by design,
-                <br />
-                <span className="text-white/30">united by purpose.</span>
-              </h2>
-            </div>
+          <div className="max-w-2xl">
+            <p className="text-xs font-bold uppercase tracking-[0.25em] text-orange mb-3">
+              Our Edge
+            </p>
+            <h2 className="text-3xl font-extrabold tracking-tight text-white">
+              Diverse by design,
+              <br />
+              <span className="text-white/30">united by purpose.</span>
+            </h2>
+          </div>
+
+          <div className="mt-14 grid gap-10 md:grid-cols-3 lg:gap-12">
             {[
               {
-                title: "Global Alumni, Local Roots",
-                body: "Our partners trained at Big-4 firms and global corporations across four continents — bringing world-class rigour to Nigerian business realities.",
+                title: "Global Standards. Local Understanding.",
+                body: "Our experience spans leading professional-services firms and international engagements, giving us a broader perspective on how businesses operate. We bring that perspective to the realities of Nigerian businesses—combining international rigour with practical local understanding.",
               },
               {
-                title: "Youthful Energy, Seasoned Judgement",
-                body: "We combine the agility of a new-era firm with the depth of seasoned professionals who have navigated complex, high-stakes engagements.",
+                title: "Senior Minds. Direct Access.",
+                body: "We believe clients should have access to the people responsible for their work. Our structure keeps senior professionals close to the engagement, enabling faster decisions, deeper understanding, and advice that is grounded in the client's actual business.",
+              },
+              {
+                title: "Professional Expertise. Technology-Enabled Delivery.",
+                body: "We combine established professional disciplines with data, technology, and emerging AI capabilities to make our work more efficient, insightful, and practical. The result is not technology for its own sake, but better information, clearer decisions, and stronger outcomes.",
               },
             ].map((item) => (
               <div key={item.title} className="border-l border-orange/30 pl-6">

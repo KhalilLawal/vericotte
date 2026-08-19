@@ -73,10 +73,10 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="tel:+2341234567890"
+                  href="tel:+2348136410625"
                   className="transition-colors duration-200 hover:text-orange"
                 >
-                  +234 (0) 123 456 7890
+                  +234 813 641 0625
                 </a>
               </li>
             </ul>

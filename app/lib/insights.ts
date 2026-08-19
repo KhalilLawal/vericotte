@@ -29,7 +29,7 @@ export const ARTICLES: Article[] = [
     date: "March 15, 2026",
     readTime: "8 min read",
     author: "Adeoye H. Abiola",
-    authorTitle: "Partner, Tax",
+    authorTitle: "Lead, Tax",
     excerpt:
       "The Finance Act 2024 introduces significant changes to corporate income tax, VAT administration, and transfer pricing regulations. Here's what every business leader needs to know about the shifting fiscal landscape.",
     image: "https://picsum.photos/seed/finance-act/800/450",
@@ -41,7 +41,7 @@ export const ARTICLES: Article[] = [
     category: "Audit & Assurance",
     date: "February 28, 2026",
     readTime: "11 min read",
-    author: "Oladimeji Lawal",
+    author: "Dimeji Lawal",
     authorTitle: "Managing Partner",
     excerpt:
       "Two years into mandatory IFRS 17 adoption, we examine what insurance companies got right, the pitfalls to avoid, and what the standard means for financial reporting quality.",
@@ -56,7 +56,7 @@ export const ARTICLES: Article[] = [
     date: "January 20, 2026",
     readTime: "9 min read",
     author: "Adeoye H. Abiola",
-    authorTitle: "Partner, Tax",
+    authorTitle: "Lead, Tax",
     excerpt:
       "Multinational groups operating across Nigeria, Ghana, and Kenya face a patchwork of transfer pricing regimes. Our regional specialist breaks down the key compliance obligations.",
     image: "https://picsum.photos/seed/transfer-pricing/800/450",
@@ -108,7 +108,7 @@ export const ARTICLES: Article[] = [
     date: "September 2, 2025",
     readTime: "10 min read",
     author: "Adeoye H. Abiola",
-    authorTitle: "Partner, Tax",
+    authorTitle: "Lead, Tax",
     excerpt:
       "A FIRS desk or field audit notice can be unsettling. Our tax team outlines exactly what to expect, what records to compile, and how to engage the process professionally.",
     image: "https://picsum.photos/seed/firs-audit/800/450",
@@ -120,7 +120,7 @@ export const ARTICLES: Article[] = [
     category: "Audit & Assurance",
     date: "August 19, 2025",
     readTime: "7 min read",
-    author: "Oladimeji Lawal",
+    author: "Dimeji Lawal",
     authorTitle: "Managing Partner",
     excerpt:
       "Fraud losses in Nigerian businesses reached a historic high in 2024. Forensic accounting is no longer a reactive measure — discover why proactive forensic reviews are becoming standard practice.",

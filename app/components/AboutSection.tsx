@@ -5,15 +5,15 @@ import { useScrollReveal } from "@/app/hooks/useScrollReveal";
 const DIRECTION_CARDS = [
   {
     title: "Our Vision",
-    text: "To be the leading audit, tax, and advisory firm in Nigeria — trusted for excellence, innovation, and integrity.",
+    text: "To be a leading professional services firm, trusted to simplify complexity, enable better decisions, and help businesses build a more successful and sustainable future.",
   },
   {
     title: "Our Mission",
-    text: "To deliver excellence in audit, tax, and advisory services with precision and personal commitment to every client.",
+    text: "To deliver trusted audit, tax, and advisory solutions by combining professional expertise, industry insight, technology, and innovative thinking to help our clients comply, improve, and grow.",
   },
   {
     title: "Our Promise",
-    text: "Navigating complexity with you — always. We stand beside our clients through every challenge and opportunity.",
+    text: "We make complexity simpler and progress achievable — bringing clarity, practical solutions, and a commitment to stand with our clients through every challenge and opportunity.",
   },
 ];
 
@@ -33,20 +33,16 @@ export default function AboutSection() {
               </span>
             </div>
 
-            <h2 className="mb-6 text-3xl font-extrabold leading-tight text-white lg:text-4xl">
-              A New Powerhouse in Audit, Tax &amp; Advisory
-            </h2>
-
             <p className="mb-4 text-sm leading-relaxed text-white/65">
-              Vericotte was established with a singular purpose — to bring
-              rigorous international standards, deep sector expertise, and
-              genuine innovation to Nigeria&rsquo;s professional services
-              landscape.
+              Vericotte is a technology-driven professional services firm
+              delivering audit, tax, and advisory solutions to forward-thinking
+              organisations. We operate at the intersection of financial
+              precision, regulatory intelligence, and strategic insight—supporting
+              businesses navigating increasingly complex financial landscapes.
             </p>
             <p className="mb-8 text-sm leading-relaxed text-white/65">
-              We serve businesses of every scale, from ambitious start-ups to
-              established conglomerates, providing audit, tax, and advisory
-              services that create measurable value and lasting confidence.
+              Our approach is deliberate: rigorous in execution, analytical in
+              thinking, and aligned with global standards.
             </p>
 
             <a
